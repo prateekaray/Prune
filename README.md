@@ -1,42 +1,18 @@
 <div align="center">
-🪓 PRUNE
-The Voxel-Octagon Protocol
+🪓 #PRUNE
+#The Voxel-Octagon Protocol
 A peer-to-peer spatial voxel ledger engineered to survive both Cryptographically Relevant Quantum Computers and Artificial Superintelligence.
 > "NSA Urges Immediate Acceleration to Post-Quantum Cryptography After Frontier AI Labs Uncover Weaknesses in Elliptic-Curve Standards" — December 2, 2026
 > 
 </div>
-Why every existing blockchain is living on borrowed time
+##Why every existing blockchain is living on borrowed time
 Modern blockchains were designed for an adversary that runs classical servers and thinks at human speed. Patching ECDSA with a lattice signature doesn't fix that—it bolts a steel door onto a wooden shed while your opponent walks straight through the walls.
 PRUNE is built from scratch for two simultaneous adversaries:
  * Adversary Q (Fault-Tolerant Quantum Computer): Breaks ECDSA/EdDSA via Shor’s algorithm, halves hash preimage security via Grover’s algorithm, and threatens mathematically young algebraic post-quantum schemes (remember SIKE getting cracked on a single CPU core in an hour).
  * Adversary A (Artificial Superintelligence): Does not need to break cryptography at all. It drains Turing-complete DeFi via 500-step flash-loan exploits synthesized in milliseconds, predicts deterministic leader schedules epochs ahead for near-zero-variance MEV, out-optimizes humans in PoW ASICs and PoS capital accumulation, and captures token-weighted DAOs.
 PRUNE does not assume humans will outsmart an ASI. It shrinks every blast radius into an isolated local chunk, segregates hardware into weight classes so datacenters cannot bully edge devices, pays rival AI agents more to smash exploits than an attacker can afford to bribe them, blinds strategic foresight with real physical noise, and amputates corrupted branches automatically.
-Architecture at a Glance
-+-------------------------------------------------------------------------+
-|  LAYER 4: MULTIVERSE RECOVERY (Chaos Seeds & Nexus Pruning)             |
-|  RF Atmospheric + Thermal + Optical Noise --> Commit-Reveal + VDF       |
-|  Equivocation / Divergence? --> Sovereign Chunks Auto-Prune Bad Branch  |
-+-----------------------------------+-------------------------------------+
-                                    |
-+-----------------------------------v-------------------------------------+
-|  LAYER 3: PROOF-OF-OCTAGON (Adversarial Consensus)                      |
-|  [Flyweight <=2GB]  +  [Middleweight 8-32GB]  +  [Heavyweight >=128GB]  |
-|  2/3 Quorum in ALL THREE Divisions + 3-Round AI-vs-AI Sparring Arena    |
-+-----------------------------------+-------------------------------------+
-                                    |  Opaque Portal Hops (2% of tx volume)
-+-----------------------------------v-------------------------------------+
-|  LAYER 2: REDSTONE VIBE-CONTRACTS (Decidable Execution)                 |
-|  Human Vibe Spec --> Untrusted AI Compiler --> Loop-Free Logic DAG      |
-|  Hardwired Bedrock Invariant Gate (Zero Reentrancy, Zero Unbounded Loop)|
-+-----------------------------------+-------------------------------------+
-                                    |
-+-----------------------------------v-------------------------------------+
-|  LAYER 1: WORLD-SEED VOXEL CHUNKS (Pure Hash Bedrock)                   |
-|  3D Lattice (x, y, z) of Isolated Local State + Burn-After-Mining OTS   |
-|  SHA3-512 / BLAKE3-512 WOTS+/XMSS (9.28 KB sigs stay local, zero bloat) |
-+-------------------------------------------------------------------------+
 
-Core Mechanisms
+##Core Mechanisms
 1. Sovereign Voxel Chunks & Portal Hops (Minecraft Intuition)
 Single-player Minecraft doesn't simulate water physics ten million blocks away. Neither does PRUNE.
  * No Global State Trie: Every user, vault, or app lives inside a localized Sovereign Chunk at coordinate (x, y, z) \in \mathbb{Z}^3, derived deterministically from the genesis World Seed.
@@ -107,17 +83,8 @@ Most crypto repos hide their failure modes behind buzzwords. Here are the five g
  * Physical Entropy Driver Trust: Atmospheric radio noise is unforgeable, but OS drivers aren't. Hardening open-source hardware beacon pipelines against supply-chain firmware tampering needs real hardware hackers.
  * Nexus Griefing vs. Liveness: Automated Timeline Pruning always picks safety over liveness—which means an attacker willing to burn capital could try to trigger borderline divergences to fragment liquidity.
  * Loop-Free Expressiveness Ceiling: Banning unbounded loops kills reentrancy and ASI fuzzing, but makes CLOBs and complex iterative curves awkward to unroll into depth-256 DAGs.
-Repository Layout
-prune-protocol/
-├── prune_whitepaper.pdf    # Full v1.0 formal specification & proofs
-├── core/                   # World-Seed chunks, WOTS+/XMSS 512-bit hash keys, Portal Hops
-├── octagon/                # Hardware weight classes, RTT triangulation, 3-round sparring
-├── multiverse/             # Physical entropy commit-reveal, VDF, Nexus Pruning engine
-├── redstone/               # Vibe Spec parser, loop-free DAG compiler, Z3 Bedrock verifier
-├── sim/                    # Discrete-event simulator + Red-MEV / Red-Formal / Red-Sybil agents
-└── specs/                  # Example Vibe-Contracts (TreasuryVault, ConstantProductAMM, Escrow)
 
-Origin & Contact
+##Origin & Contact
 I'm 16. I know basic Python, JavaScript, Go, and how games stay balanced when players try to break them. I built PRUNE by translating intuition from Minecraft chunks, UFC weight classes, and multiverse pruning into working simulations—and then letting autonomous red-team AI agents beat the design to pieces overnight until only the mechanisms that survived were left standing.
 If you find an attack vector that breaks the game theory, the Redstone compiler, or the Portal Hop lock, open an Issue or email me directly.
 
